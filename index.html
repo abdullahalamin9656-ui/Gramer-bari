@@ -984,6 +984,82 @@ body.adm #admin{padding:0}body.adm #ad{max-width:none;width:100%;padding:0!impor
 .card .ord{width:100%;border-radius:12px;padding:11px;background:var(--g);color:#fff}
 .chips button{white-space:nowrap}
 .ef2 select{width:100%;padding:10px;border-radius:10px;border:1px solid #cfc3e3;font:inherit;background:#fff}
+
+/* ===== clean theme (v2) — brand colors are the first two lines ===== */
+:root{--g:#3e1c60;--go:#c9a227;--cr:#fbfaf8;--ink:#1f1a26;--mu:#6a6473;--ln:#e9e5ef;--sf:#f5f2f9}
+body:not(.adm){background:var(--cr);color:var(--ink)}
+body:not(.adm) button{box-shadow:none}
+body:not(.adm) .btn,body:not(.adm) .cta,body:not(.adm) .pb .cta{box-shadow:none!important}
+body:not(.adm) button:active{transform:none}
+/* top */
+.ann{background:var(--g);font-size:13px;padding:6px 0;letter-spacing:.2px}
+header{position:sticky;top:0;z-index:15;background:#fff;border-bottom:1px solid var(--ln)}
+.logo b{font-size:21px;color:var(--g)}.logo small{font-size:12px}
+.srch{border:1px solid var(--ln);background:var(--sf);border-radius:12px}
+.srch:focus-within{border-color:var(--g);background:#fff}
+.srch button{background:var(--g);border-radius:0}
+.cbtn{background:transparent}
+/* hero + trust */
+.hs{background:#fff}
+.sl{aspect-ratio:16/9;max-height:460px}
+.sl.df{background:linear-gradient(120deg,#2b1243,#3e1c60)}
+.sl .lfd{opacity:.08}
+.sl.df .btn{background:var(--go);color:#201800;border-radius:10px}
+.btn{border-radius:10px;padding:11px 24px}
+.ts{background:#fff;border:1px solid var(--ln);border-radius:14px}
+.ts div{border-right:1px solid var(--ln);padding:12px 16px;font-weight:500;font-size:15px;color:var(--ink)}
+.ts svg{width:26px;height:26px}
+/* section headings */
+.sh{justify-content:flex-start;margin:34px 0 16px}
+.sh svg,.sh::before,.sh::after{display:none}
+.sh h2{font-size:24px;font-weight:700;color:var(--ink);margin:0}
+/* filters */
+.sb input,.sb select{border:1px solid var(--ln);border-radius:12px;background:#fff;box-shadow:none}
+.chips button{border:1px solid var(--ln);background:#fff;color:var(--ink);font-weight:500;padding:8px 18px}
+.chips button.on{background:var(--g);border-color:var(--g);color:#fff;box-shadow:none}
+/* product cards */
+.grid{gap:16px}
+.card{border:1px solid var(--ln);border-radius:16px;background:#fff;box-shadow:none;transition:box-shadow .2s,border-color .2s}
+.card:hover{transform:none;border-color:#d9d0e6;box-shadow:0 14px 30px -18px #3e1c6066}
+.card .im{aspect-ratio:1/1;background:var(--sf)}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .dsc{background:#d62b2b;font-size:13px;padding:5px 10px}
+.card .bdg{background:#fff;color:var(--g);font-size:12px;font-weight:600;border:1px solid var(--ln)}
+.card .cbd{padding:12px 14px 14px;gap:3px}
+.card .cbd .cc{font-size:13px;color:var(--mu)}
+.card .cbd h3{font-size:17px;line-height:1.4}
+.card .prr{font-size:17px;color:var(--ink);margin:2px 0 10px}
+.card .ord{border-radius:10px;padding:10px;font-weight:600;background:var(--g);color:#fff}
+.card .ord:hover{background:#2b1243}
+.card .ord:disabled{background:#cfc9d8}
+@media (max-width:640px){#pg.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .cbd{padding:10px 10px 12px}.card .cbd h3{font-size:15px}.card .prr{font-size:15px}.card .ord{font-size:14px;padding:9px}.sh h2{font-size:21px}}
+/* side box, offers, reviews, extra sections */
+.wp{background:#fff;border:1px solid var(--ln);border-radius:16px}
+.wp::after{display:none}
+.wp .wt{justify-content:flex-start}.wp .wt svg{display:none}
+.pb{background:var(--g);border-radius:16px}
+.pb .rd{display:none}
+.pb .rb{background:var(--go);color:#201800;transform:none;border-radius:8px;font-size:22px}
+.rv{border:1px solid var(--ln);border-radius:16px;box-shadow:none}
+.how2 li,.story2 .box,.faq details{border:1px solid var(--ln);border-radius:16px;background:#fff}
+.how2 li::before{background:var(--g)}
+.story2 .box{text-align:left}
+/* footer */
+footer{background:#231037;border-radius:0;margin-top:40px}
+footer .brand,footer h4{font-family:inherit}
+/* bottom nav: calm, one color */
+.bn{background:#fff;border:1px solid var(--ln);border-radius:20px;box-shadow:0 10px 30px -12px #1f1a2655;backdrop-filter:none}
+.bn button[data-pop]{--c:var(--g);--t:#efe9f7}
+.bn button:not(.mid){color:var(--mu);font-weight:500}
+.bn button:not(.mid)::before{opacity:0}
+.bn button:not(.mid).on{color:var(--g);font-weight:700}
+.bn button:not(.mid).on::before{opacity:1;background:var(--t)}
+.bn button:not(.mid).on svg,.bn button:not(.mid):active svg{stroke:var(--g);transform:none}
+.bn button:not(.mid).on::after{display:none}
+.bn .mid,.bn .mid.on{background:var(--g);color:#fff;box-shadow:0 8px 18px -6px #3e1c6088}
+.bn button:hover svg{transform:none}
+.wa{width:50px;height:50px;font-size:25px;box-shadow:0 8px 18px -8px #0006}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div class="ann"><div class="wrap" id="annt"></div></div>
 <header><div class="wrap hd"><a class="logo" href="#"><i class="lg"><img src="logo-icon.png?v=2" alt="" width="46" height="46" onerror="this.parentNode.style.cssText='background:linear-gradient(135deg,#45107f,#6929b0);box-shadow:0 5px 0 #2a094d';this.replaceWith('🌿')"></i><span><b>গ্রামের বাড়ি</b><small>প্রকৃতির ছোঁয়া, আপনার ঘরে</small></span></a><div class="srch"><input id="q" type="search" placeholder="পণ্য খুঁজুন…" aria-label="পণ্য খুঁজুন" autocomplete="off"><button data-qgo aria-label="খুঁজুন"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></div><button class="cbtn ubtn" data-acct aria-label="অ্যাকাউন্ট ও লগইন"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><em id="ulb">লগইন</em></button><button class="cbtn" data-cart aria-label="কার্ট"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 7H6"/></svg><span class="cnt" data-n>0</span><em>কার্ট</em></button></div><nav class="gnav"><div class="wrap"><a class="on" href="#">হোম</a><div class="dd"><a href="#products">আমাদের পণ্য ▾</a><div class="ddm" id="ddm"></div></div><a href="#story">আমাদের সম্পর্কে</a><a href="#videos" id="nv" hidden>ভিডিও</a><a href="#contact">যোগাযোগ</a><span class="slg">প্রকৃতি ও ঐতিহ্যের সাথে…</span></div></nav></header>
